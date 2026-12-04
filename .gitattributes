@@ -1,0 +1,8 @@
+# 源码在本地按 GBK 存储（Keil 编辑器默认），入库统一转 UTF-8，
+# 这样 GitHub 网页/VS Code 阅读不乱码，而本地工作区保持不变。
+*.c   working-tree-encoding=GBK
+*.h   working-tree-encoding=GBK
+*.txt working-tree-encoding=GBK
+
+# 个别文件为 GB18030 超集编码，单独指定
+APP/MATH/kalman.c working-tree-encoding=GB18030
